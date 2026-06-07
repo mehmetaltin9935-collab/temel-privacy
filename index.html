@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Temel — Gizlilik Politikası</title>
+<style>
+  :root { --bg:#0B0B0B; --surface:#1A1A1A; --border:#2A2A2A; --accent:#FBFC57; --text:#FFFFFF; --muted:rgba(255,255,255,.55); }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.65; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 22px 80px; }
+  .badge { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; letter-spacing:.5px; color:var(--accent); background:rgba(251,252,87,.10); border:1px solid rgba(251,252,87,.28); padding:6px 12px; border-radius:999px; }
+  h1 { font-size:30px; font-weight:800; margin:20px 0 6px; }
+  .sub { color:var(--muted); font-size:14px; margin-bottom:32px; }
+  h2 { font-size:18px; font-weight:700; margin:34px 0 10px; }
+  p, li { color:rgba(255,255,255,.85); font-size:15px; }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:16px 18px; margin:14px 0; }
+  strong { color:#fff; }
+  hr { border:none; border-top:1px solid var(--border); margin:34px 0; }
+  .foot { color:var(--muted); font-size:13px; margin-top:8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">⬡ Temel</span>
+  <h1>Gizlilik Politikası</h1>
+  <div class="sub">Son güncelleme: 7 Haziran 2026</div>
+
+  <p>Temel (“uygulama”), disiplini sisteme çeviren bir üretkenlik uygulamasıdır. Gizliliğine saygı duyuyoruz. Bu politika, hangi verilerin işlendiğini ve nasıl korunduğunu açıklar. Özet: <strong>verilerin öncelikle senin cihazında saklanır; hesap açman, e-posta veya şifre vermen gerekmez.</strong></p>
+
+  <h2>1. Topladığımız veriler</h2>
+  <div class="card">
+    <p><strong>Sen girersen:</strong> adın (veya takma adın) ve onboarding'de yaptığın tercihler (engelin, kapasiten, mod seçimlerin), görev/alışkanlık tamamlamaların, serin, notların.</p>
+    <p><strong>Otomatik:</strong> uygulama içi ilerleme sayaçları (streak, tamamlanan günler). Reklam kimliği, konum, kişiler veya rehber <strong>toplanmaz.</strong></p>
+  </div>
+
+  <h2>2. Veriler nerede saklanır</h2>
+  <ul>
+    <li><strong>Cihazında:</strong> tüm ilerlemen ve tercihlerin telefonunun yerel deposunda tutulur.</li>
+    <li><strong>iCloud (isteğe bağlı, otomatik):</strong> cihaz değiştirdiğinde veya uygulamayı yeniden kurduğunda ilerlemen kaybolmasın diye, ilerleme verilerin Apple iCloud hesabınla senkronlanabilir. Bu veriye yalnızca sen erişirsin; biz erişemeyiz. Apple'ın <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">gizlilik politikası</a> geçerlidir.</li>
+  </ul>
+
+  <h2>3. Yapay zekâ (Koç ve görev üretimi)</h2>
+  <div class="card">
+    <p>Koç ile konuşman ve sana özel görev üretimi için, ilgili mesajlar şifreli bağlantı üzerinden bizim güvenli aracı sunucumuza (Cloudflare Workers), oradan da yapay zekâ sağlayıcımız <strong>DeepSeek</strong>'e iletilir. Yanıt döndükten sonra bu içerik tarafımızca <strong>geriye dönük saklanmaz</strong>. Aracı sunucu yalnızca isteği iletir; içeriği depolamaz. DeepSeek'in veri işleme koşulları sağlayıcı tarafında geçerlidir.</p>
+  </div>
+
+  <h2>4. Bildirimler</h2>
+  <p>İzin verirsen, hatırlatma ve motivasyon bildirimleri gönderiririz. Bunlar cihazında planlanır; izni dilediğin an iOS Ayarlar'dan kapatabilirsin.</p>
+
+  <h2>5. Abonelik ve ödemeler</h2>
+  <p>Premium abonelik App Store üzerinden yönetilir. Ödeme bilgilerin <strong>Apple tarafından</strong> işlenir; biz kart veya ödeme bilgine erişmeyiz. Aboneliğini istediğin an iOS Ayarlar &gt; Apple Kimliği &gt; Abonelikler'den iptal edebilirsin.</p>
+
+  <h2>6. Üçüncü taraflar</h2>
+  <ul>
+    <li><strong>Apple</strong> — iCloud senkronizasyonu ve abonelik ödemeleri.</li>
+    <li><strong>DeepSeek</strong> — yapay zekâ mesaj/görev işleme.</li>
+    <li><strong>Cloudflare</strong> — istekleri ileten güvenli aracı altyapı.</li>
+  </ul>
+  <p>Verilerini reklam amacıyla satmıyor veya paylaşmıyoruz.</p>
+
+  <h2>7. Verilerini silme</h2>
+  <p>Uygulama içinde <strong>Ayarlar &gt; Tüm verimi sil</strong> ile tüm yerel verilerini kalıcı olarak silebilirsin. Uygulamayı kaldırmak da cihazındaki verileri siler. iCloud kopyası için cihazının iCloud ayarlarından uygulama verisini kaldırabilirsin.</p>
+
+  <h2>8. Çocuklar</h2>
+  <p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamayız.</p>
+
+  <h2>9. Değişiklikler</h2>
+  <p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişikliklerde uygulama içinde veya bu sayfada güncel tarihle bildiririz.</p>
+
+  <h2>10. İletişim</h2>
+  <p>Soruların için: Instagram <a href="https://instagram.com/basaritemeli" target="_blank" rel="noopener">@basaritemeli</a></p>
+
+  <hr />
+  <div class="foot">© 2026 Temel · disiplinle kuruldu</div>
+</div>
+</body>
+</html>
